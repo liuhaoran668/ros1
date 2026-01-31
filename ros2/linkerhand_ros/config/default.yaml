@@ -1,0 +1,15 @@
+linkerhand_node:
+  ros__parameters:
+    side: "left"
+    model: "L6"
+    can_interface: "can0"
+    publish_rate: 100.0
+    force_sensor_rate: 50.0
+    force_sensor_enabled: true
+    joint_names:
+      - thumb
+      - index
+      - middle
+      - ring
+      - pinky
+      - thumb_rotation

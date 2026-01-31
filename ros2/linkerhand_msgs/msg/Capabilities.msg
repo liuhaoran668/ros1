@@ -1,0 +1,9 @@
+string model_name
+bool angle_read
+bool angle_write
+bool speed_read
+bool speed_write
+bool torque_read
+bool torque_write
+bool force_sensor
+string[] joint_names
