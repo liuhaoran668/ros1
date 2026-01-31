@@ -208,6 +208,10 @@ class TorqueManager:
             return None
         return (self._latest_data.torques, self._latest_data.timestamp)
 
+    def request_sense(self) -> None:
+        """Send torque sensing request (for external scheduling)."""
+        self._send_sense_request()
+
     def stream(
         self, interval_ms: float = 100, maxsize: int = 100
     ) -> IterableQueue[TorqueData]:

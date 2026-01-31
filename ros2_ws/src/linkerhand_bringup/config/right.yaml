@@ -1,0 +1,16 @@
+/**:
+  ros__parameters:
+    side: right
+    interface_name: can0
+    interface_type: socketcan
+    joint_names:
+      - thumb_flexion
+      - thumb_abduction
+      - index_flexion
+      - middle_flexion
+      - ring_flexion
+      - pinky_flexion
+    state_publish_rate: 50.0
+    force_publish_rate: 20.0
+    enabled: true
+

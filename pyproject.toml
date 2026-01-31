@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Linkerhand Python SDK"
 readme = "README.md"
 authors = [{ name = "Jason Yip", email = "yezi.2022@outlook.com" }]
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = [
     "python-can>=4.6.1",
 ]

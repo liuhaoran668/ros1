@@ -489,6 +489,17 @@ class ForceSensorManager:
         self._aggregation_thread: threading.Thread | None = None
         self._finger_queues: dict[str, IterableQueue[ForceSensorData]] | None = None
 
+    def request(self, finger_name: str) -> None:
+        """Send a force sensor request for a single finger (for external scheduling)."""
+        if finger_name not in self._fingers:
+            raise ValidationError(f"Unknown finger name: {finger_name}")
+        self._fingers[finger_name]._send_request()
+
+    def request_all(self) -> None:
+        """Send force sensor requests for all fingers (for external scheduling)."""
+        for finger_name in self.FINGER_COMMANDS:
+            self._fingers[finger_name]._send_request()
+
     def get_data_blocking(self, timeout_ms: float = 1000) -> AllFingersData:
         """Get force sensor data for all fingers with blocking wait.
 

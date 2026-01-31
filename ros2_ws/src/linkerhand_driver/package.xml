@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>linkerhand_driver</name>
+  <version>0.0.0</version>
+  <description>LinkerHand L6 ROS2 驱动节点（rclpy）。</description>
+  <maintainer email="yezi.2022@outlook.com">Jason Yip</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>linkerhand_msgs</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+  <test_depend>pytest</test_depend>
+</package>
